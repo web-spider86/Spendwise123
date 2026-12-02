@@ -1,0 +1,6 @@
+{
+  "name": "SpendWise",
+  "description": "Personal expense manager, spending leak analyzer, and AI financial advisor supporting PKR and all world currencies.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
